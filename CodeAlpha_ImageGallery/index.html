@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🌟Image Gallery</h1>
+
+<div class="controls">
+
+<input type="text" id="searchBox" placeholder="Search Image...">
+
+<button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="filterImages('all')">All</button>
+<button onclick="filterImages('Nature 1')">Nature 1</button>
+<button onclick="filterImages('Nature 2')">Nature 2</button>
+<button onclick="filterImages('Forest')">Forest</button>
+<button onclick="filterImages('Moon')">Moon</button>
+<button onclick="filterImages('Sivan')">Sivan</button>
+<button onclick="filterImages('Murugan')">Murugan</button>
+<button onclick="filterImages('Car')">Car</button>
+<button onclick="filterImages('Flowers')">Floewrs</button>
+
+</div>
+
+<h3>Total Images : 6</h3>
+
+<div class="gallery">
+
+<div class="card">
+<img src="images/img1.jpg" alt="Nature 1" onclick="openImage(this)">
+<p>Nature 1</p>
+</div>
+
+<div class="card">
+<img src="images/img2.jpg" alt="Nature 2" onclick="openImage(this)">
+<p>Nature 2</p>
+</div>
+
+<div class="card">
+<img src="images/img3.jpg" alt="Forest" onclick="openImage(this)">
+<p>Forest</p>
+</div>
+
+<div class="card">
+<img src="images/img4.jpg" alt="Moon" onclick="openImage(this)">
+<p>Moon</p>
+</div>
+
+<div class="card">
+<img src="images/img5.jpg" alt="Sivan" onclick="openImage(this)">
+<p>Sivan</p>
+</div>
+
+<div class="card">
+<img src="images/img6.jpg" alt="Murugan" onclick="openImage(this)">
+<p>Murugan</p>
+</div>
+
+<div class="card">
+    <img src="images/img7.jpg" alt="Car" onclick="openImage(this)">
+    <p>Car</p>
+</div>
+
+<div class="card">
+    <img src="images/img8.jpg" alt="Flowers" onclick="openImage(this)">
+    <p>Flowers</p>
+</div>
+
+</div>
+
+<div id="lightbox">
+
+<span class="close" onclick="closeImage()">&times;</span>
+
+<img id="lightbox-img">
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
